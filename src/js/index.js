@@ -1,4 +1,4 @@
-import { showNav, cleanLocalStorage } from "./bundle";
+import { showNav } from "./bundle";
 
 const newTest = document.querySelector("#new-test");
 const navbarButton = document.querySelector("#nav-btn");

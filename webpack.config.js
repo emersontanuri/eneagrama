@@ -13,8 +13,13 @@ module.exports = {
         filename: "[name].js"
     },
     devServer: {
-        contentBase: path.resolve(__dirname, "dist"),
-        publicPath: "/js/"
+        static: {
+            directory: path.resolve(__dirname, "dist"),
+            publicPath: "/"
+        },
+        devMiddleware: {
+            publicPath: "/js/"
+        }
     },
     module: {
         rules: [
