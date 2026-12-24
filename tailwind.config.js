@@ -1,4 +1,6 @@
+/** @type {import('tailwindcss').Config} */
 module.exports = {
+  content: ["./dist/**/*.html", "./src/**/*.js"],
   theme: {
     container: {
       center: true,
@@ -14,6 +16,5 @@ module.exports = {
       }
     }
   },
-  variants: {},
   plugins: []
 }
